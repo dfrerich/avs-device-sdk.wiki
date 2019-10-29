@@ -203,13 +203,13 @@ Content-ID: {{Audio Item CID}}
   <tr>
  <td>playBehavior</td>
     <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>. When your client receives <code>Speak.playBehavior</code> directive with any of the following values:
-<br><br>
-<code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
-<br><br>
-<code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
-<br><br>
-<code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. </td>
-
+    <br><br>
+    <code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing <code>Speak</code> directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
+    <br><br>
+    <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
+    <br><br>
+    <code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive.
+    </td>
     <td>string</td>
 </tr>
 <tr>
