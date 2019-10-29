@@ -1,3 +1,5 @@
+DRAFT
+
 When users make requests to Alexa, the `SpeechSynthesizer` interface returns the appropriate response as an audio binary attachment.
 For instance, when a user asks Alexa, "What's the weather in Seattle?"  Alexa returns a `speak` directive to your client with the answer contained in a binary audio attachment, which your client needs to process and play.
 
