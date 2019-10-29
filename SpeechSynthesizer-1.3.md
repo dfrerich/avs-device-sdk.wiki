@@ -151,13 +151,15 @@ Content-ID: {{Audio Item CID}}
 
 **Header Parameters**
 
-<table style="width:100%"> <tbody> </tbody> <colgroup><col width="25%"> <col width="65%"> <col width="10%"> </colgroup>
+<table style="width:100%"><tbody></tbody><colgroup><col width="25%"><col width="65%"><col width="10%"></colgroup>
   <thead>
   <tr>
     <th><strong>Parameter</strong></th>
     <th><strong>Description</strong></th>
     <th><strong>Type</strong></th>
-  </tr> </thead> <tbody>
+  </tr>
+  </thead>
+  <tbody>
   <tr>
     <td>messageId</td>
     <td>A unique ID used to represent a specific message.</td>
@@ -172,13 +174,15 @@ Content-ID: {{Audio Item CID}}
 
 **Payload Parameters**
 
-<table style="width:100%"> <tbody> </tbody> <colgroup><col width="25%"> <col width="65%"> <col width="10%"> </colgroup>
+<table style="width:100%"><tbody></tbody><colgroup><col width="25%"><col width="65%"><col width="10%"></colgroup>
   <thead>
   <tr>
     <th><strong>Parameter</strong></th>
     <th><strong>Description</strong></th>
     <th><strong>Type</strong></th>
-  </tr> </thead> <tbody>
+  </tr>
+  </thead>
+  <tbody>
   <tr>
     <td>url</td>
     <td>A unique identifier for audio content. The URL always follows the prefix <code>cid:</code>.
@@ -199,13 +203,13 @@ Content-ID: {{Audio Item CID}}
   <tr>
  <td>playBehavior</td>
     <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>. When your client receives <code>Speak.playBehavior</code> directive with any of the following values:
-
+<br><br>
 <code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
-
+<br><br>
 <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
+<br><br>
+<code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. </td>
 
-<code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. 
-</td>
     <td>string</td>
 </tr>
 <tr>
@@ -218,21 +222,23 @@ Content-ID: {{Audio Item CID}}
 
 **Caption Parameters**
 
-<table style="width:100%"> <tbody> </tbody> <colgroup><col width="25%"> <col width="65%"> <col width="10%"> </colgroup>
+<table style="width:100%"><tbody></tbody><colgroup><col width="25%"><col width="65%"><col width="10%"></colgroup>
   <thead>
   <tr>
     <th><strong>Parameter</strong></th>
     <th><strong>Description</strong></th>
     <th><strong>Type</strong></th>
-  </tr> </thead> <tbody>
+  </tr>
+  </thead>
+  <tbody>
   <tr>
     <td>content</td>
-    <td>The time encoded caption text in the [WEBVTT] format.</td>
+    <td>The time encoded caption text in the <a href="https://www.w3.org/TR/webvtt1/">WEBVTT</a> format.</td>
     <td>string</td>
   </tr>
   <tr>
     <td>type</td>
-    <td>The format type of the string in the content field. Currently [WEBVTT] is the only supported type, but new formats may be added in the future.</td>
+    <td>The format type of the string in the content field. Currently <a href="https://www.w3.org/TR/webvtt1/">WEBVTT</a> is the only supported type, but new formats may be added in the future.</td>
     <td>string</td>
   </tr>
   </tbody>
@@ -410,4 +416,3 @@ Interrupted events occur through use of voice, physical tap-to-talk or a `Speak`
 
   </tbody>
 </table>
-
