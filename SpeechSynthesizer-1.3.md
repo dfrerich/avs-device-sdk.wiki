@@ -200,10 +200,12 @@ Content-ID: {{Audio Item CID}}
  <td>playBehavior</td>
     <td>Specifies the desired playback behavior when device receives multiple Play directives. Accepted values: <code>REPLACE_ALL</code>, <code>ENQUEUE</code> and <code>REPLACE_ENQUEUED</code>. When your client receives <code>Speak.playBehavior</code> directive with any of the following values:
 
-- <code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
-- <code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
-- <code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. </td>
+<code>REPLACE_ALL</code>: You must send a <code>SpeechInterrupted</code> event. The context <code>playerActivity</code> should transition to <code>INTERRUPTED</code>.  The existing `speak` directives queue is removed and the new <code>Speak</code> directive is enqueued. Any playing TTS should immediately stop. You should start playing the new audio from the new Speak directive and replace the current and enqueued directives.
 
+<code>ENQUEUE</code>: The new Speak directive is played after all previously submitted and enqueued speech directives have rendered.
+
+<code>REPLACE_ENQUEUED</code>: Replace all directives in the queue. This does not impact the currently playing directive. 
+</td>
     <td>string</td>
 </tr>
 <tr>
@@ -225,12 +227,12 @@ Content-ID: {{Audio Item CID}}
   </tr> </thead> <tbody>
   <tr>
     <td>content</td>
-    <td>The time encoded caption text in the [WEBVTT](https://www.w3.org/TR/webvtt1/) format.</td>
+    <td>The time encoded caption text in the [WEBVTT] format.</td>
     <td>string</td>
   </tr>
   <tr>
     <td>type</td>
-    <td>The format type of the string in the content field. Currently [WEBVTT](https://www.w3.org/TR/webvtt1/) is the only supported type, but new formats may be added in the future.</td>
+    <td>The format type of the string in the content field. Currently [WEBVTT] is the only supported type, but new formats may be added in the future.</td>
     <td>string</td>
   </tr>
   </tbody>
